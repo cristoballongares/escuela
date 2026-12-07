@@ -22,7 +22,7 @@ Practicar problemas **sin saber de qué tema son** (aleatorios, sin ver etiqueta
 **Simulacros**: Mínimo 5 con personas antes de las entrevistas reales.
 
 ## Recursos
-- **Zero to Offer**: [pendiente]
+- **Zero to Offer**: https://pittcs.wiki/guides/zero-to-offer
 - **Tech Interview Handbook**: https://www.techinterviewhandbook.org/
 - **interviewing.io**: https://interviewing.io/
 - **System Design Primer** (solo fundamentos): https://github.com/donnemartin/system-design-primer
